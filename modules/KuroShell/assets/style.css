@@ -1,0 +1,51 @@
+headerbar.kuro-header {
+  background-image: linear-gradient(to right, #edf7ff, #dcecf8);
+  color: #29465f;
+  border-bottom: 1px solid #a9cadd;
+  box-shadow: none;
+  min-height: 34px;
+  padding: 3px 7px;
+}
+headerbar.kuro-header button { color: #29465f; }
+.kuro-notebook > header {
+  background: #dceaf5;
+  border: none;
+  padding: 2px 6px 0 6px;
+}
+.kuro-notebook > header tab {
+  background: transparent;
+  color: #456784;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 0 2px;
+  min-height: 27px;
+}
+.kuro-notebook > header tab:checked { color: #ffffff; }
+.kuro-tab button { padding: 0; min-height: 17px; min-width: 17px; border: 0; background: transparent; box-shadow: none; }
+.kuro-tab button:hover { background: alpha(#ffffff, .20); }
+.kuro-tab .tab-title { font-weight: 600; }
+.kuro-page { background: transparent; }
+.kuro-page vte-terminal { background: transparent; padding: 7px 8px; }
+.kuro-page scrollbar { background: #e7f2fa; }
+.kuro-page scrollbar slider { background: #91b6d2; min-width: 5px; border: 1px solid #e7f2fa; }
+
+headerbar.kuro-header button:not(.titlebutton) {
+    background-image: none;
+    background-color: #e3f0fa;
+    color: #345a7c;
+    border: 1px solid #b5cfe3;
+    border-radius: 6px;
+    box-shadow: none;
+    text-shadow: none;
+    -gtk-icon-shadow: none;
+}
+
+headerbar.kuro-header button:not(.titlebutton):hover {
+    background-color: #cde4f5;
+}
+
+headerbar.kuro-header button:not(.titlebutton):active,
+headerbar.kuro-header button:not(.titlebutton):checked {
+    background-color: #b7d5eb;
+}
